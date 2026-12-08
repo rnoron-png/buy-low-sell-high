@@ -3,6 +3,7 @@
 Demo video: [PASTE VIDEO LINK HERE]
 
 CISC 121 Individual Project
+
 Rhys Noronha, 20607263
 
 ## Description
