@@ -1,6 +1,9 @@
 # Buy Low, Sell High
 
-Demo video: [PASTE VIDEO LINK HERE]
+Demo video: https://github.com/user-attachments/assets/be8e6cbf-7d45-4ec2-9da1-af79aa69d36f
+
+
+
 
 CISC 121 Individual Project
 
